@@ -1,150 +1,115 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-BR">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Leandro | Portfólio</title>
-    <link rel="stylesheet" href="style.css">
-
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfólio de Leandro dos Reis: suporte de T.I e desenvolvimento de sistemas.">
+  <title>Leandro dos Reis | Portfólio</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@2.16.0/devicon.min.css">
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-    <header>
-        <div class="container header-content">
-            <h1>Leandro dos Reis</h1>
-            <nav>
-                <a href="#home">Home</a>
-                <a href="#skills">Skills</a>
-                <a href="#projetos">Projetos</a>
-                <a href="#experiencia">Experiência</a>
-                <a href="#contato">Contato</a>
-            </nav>
-        </div>
-    </header>
+  <header>
+    <div class="container header-content">
+      <a class="logo" href="#home">Leandro dos Reis</a>
+      <nav>
+        <a href="#projetos">Projetos</a>
+        <a href="#skills">Skills</a>
+        <a href="#experiencia">Experiência</a>
+        <a href="#contato">Contato</a>
+      </nav>
+    </div>
+  </header>
 
-    <section id="home" class="hero">
-        <div class="container hero-layout">
-
-        <div class="hero-img">
-            <img src="img/perfil.png" alt="Leandro">
+  <main>
+    <section id="home" class="container hero">
+      <div>
+        <h1>Suporte de T.I que também desenvolve sistemas</h1>
+        <p>Sou o Leandro, estagiário de suporte técnico na SEDUC/SP, técnico em Desenvolvimento de Sistemas pelo SENAI e estudante de Engenharia da Computação na UNIVESP.</p>
+        <div class="buttons">
+          <a href="#projetos" class="btn">Ver projetos</a>
+          <a href="https://github.com/leandrodosreis" class="btn btn-outline" target="_blank" rel="noopener">Abrir GitHub</a>
         </div>
-
-        <div class="hero-text">
-            <h2>Olá, eu sou o Leandro 👋</h2>
-            <p>Desenvolvedor Full-Stack em formação</p>
-            <p>BEM VINDO AO MEU PORTIFÓLIO.</p>
-            <p>Atualmente estou matriculado na UNIVESP (Universidade Virtual do Estado de São Paulo), no curso de Engenharia da Computação, e de forma simultanea estou matriculado no SENAI (Serviço Nacional de Aprendizagem Industrial), onde estou cursando Desenvolvimento de Sistemas</p>
-            <p>Aqui você encontrará meus projetos e informações profissionais.</p>
-            <br>
-            <div class="hero-buttons">
-                <a href="#projetos" class="btn">Ver Projetos</a>
-                <a href="https://github.com/leandrodosreis" target="_blank" class="btn-outline">GitHub</a>
-            </div>
-        </div>
-
-        </div>
+      </div>
+      <img class="foto" src="img/perfil.png" alt="Foto de Leandro dos Reis">
     </section>
 
-    <section id="skills">
-        <div class="container center">
-            <h2>Stacks Técnicas</h2>
+    <section id="projetos" class="container">
+      <h2>Projetos</h2>
 
-            <div class="skills-container">
-                <div class="skill-box">
-                    <h3>Back-end</h3>
-                    <p>NodeJs, Java, Python, API.Rest</p>
-                </div>
+      <article class="card destaque">
+        <h3>Ecoleta (TCC do SENAI)</h3>
+        <p>Plataforma que conecta estabelecimentos geradores de resíduos a empresas coletoras.</p>
+        <p>Fui o gestor do projeto (prazos e metodologias) e desenvolvi o front-end do app da empresa coletora, integrado a uma API.</p>
+        <p class="tags">React, Vite, CSS responsivo, integração com API REST</p>
+        <a href="https://github.com/leandrodosreis/Ecoleta-TCC" target="_blank" rel="noopener">Ver código</a>
+      </article>
 
-                <div class="skill-box">
-                    <h3>Front-end</h3>
-                    <p>HTML, CSS, JavaScript, Python</p>
-                </div>
+      <div class="grid">
+<article class="card"><h3>Consulta de CEP (Android)</h3><p>App que busca endereços na API ViaCEP, por CEP ou por estado, cidade e rua.</p><p class="tags">Kotlin, Jetpack Compose, Retrofit</p><a href="https://github.com/leandrodosreis/Cosumo-API-Kotlin" target="_blank" rel="noopener">Ver código</a></article>
+<article class="card"><h3>Quiz Game (Android)</h3><p>Quiz com pontuação e navegação entre início, perguntas e resultado.</p><p class="tags">Kotlin, Jetpack Compose, Navigation Compose</p><a href="https://github.com/leandrodosreis/QuizGame-Kotlin" target="_blank" rel="noopener">Ver código</a></article>
+<article class="card"><h3>Lista de jogos (Android)</h3><p>Listas verticais e horizontais de jogos, com filtro por estúdio.</p><p class="tags">Kotlin, Jetpack Compose, LazyColumn e LazyRow</p><a href="https://github.com/leandrodosreis/ListasLazy" target="_blank" rel="noopener">Ver código</a></article>
+<article class="card"><h3>Sistema de Streaming</h3><p>Back-end com CRUD de filmes e banco de 11 tabelas, 4 delas intermediárias.</p><p class="tags">Node.js, Express, Knex, MySQL, Kanban</p><a href="https://github.com/leandrodosreis/FilmesSystem" target="_blank" rel="noopener">Ver código</a></article>
+        <article class="card">
+          <img src="img/projeto1.png" alt="Tela do Estaciona App">
+          <h3>Estaciona App</h3>
+          <p>Aplicação para ajudar donos de estacionamento a controlar a entrada e a saída de carros.</p>
+          <p class="tags">Java</p>
+          <a href="https://github.com/leandrodosreis/estaciona-app" target="_blank" rel="noopener">Ver código</a>
+        </article>
 
-                <div class="skill-box">
-                    <h3>Banco de Dados</h3>
-                    <p>MySQL</p>
-                </div>
-
-                <div class="skill-box">
-                    <h3>Gestão</h3>
-                    <p>Scrum, Kanban, XP, Waterfall</p>
-                </div>
-
-                <div class="skill-box">
-                    <h3>Ferramentas</h3>
-                    <p>Git, GitHub, Render, Postman, Jira, Trello, Figma</p>
-                </div>
-            </div>
-        </div>
+        <article class="card">
+          <img src="img/projeto2.png" alt="Tela dos mini projetos">
+          <h3>Mini projetos JavaScript</h3>
+          <p>Página web criada com um professor para praticar JavaScript e trabalho em equipe.</p>
+          <p class="tags">HTML, CSS, JavaScript</p>
+          <a href="https://leandrodosreis.github.io/05-mini-projetos-leandrodosreis/" target="_blank" rel="noopener">Abrir site</a>
+        </article>
+      </div>
     </section>
 
-    <section id="projetos">
-        <div class="container center">
-            <h2>Projetos</h2>
+    <section id="skills" class="container">
+<h2>Skills</h2>
+<div class="grid">
+<article class="card"><h3><i class="bi bi-window" aria-hidden="true"></i> Front-end</h3><ul class="chips"><li><i class="devicon-html5-plain" aria-hidden="true"></i>HTML5</li><li><i class="devicon-css3-plain" aria-hidden="true"></i>CSS3</li><li><i class="devicon-javascript-plain" aria-hidden="true"></i>JavaScript</li><li><i class="devicon-react-original" aria-hidden="true"></i>React</li><li><i class="devicon-tailwindcss-original" aria-hidden="true"></i>Tailwind CSS</li><li><i class="devicon-bootstrap-plain" aria-hidden="true"></i>Bootstrap</li></ul></article>
+<article class="card"><h3><i class="bi bi-phone" aria-hidden="true"></i> Mobile</h3><ul class="chips"><li><i class="devicon-kotlin-plain" aria-hidden="true"></i>Kotlin</li><li><i class="devicon-jetpackcompose-plain" aria-hidden="true"></i>Jetpack Compose</li><li><i class="bi bi-layers" aria-hidden="true"></i>MVVM</li></ul></article>
+<article class="card"><h3><i class="bi bi-hdd-network" aria-hidden="true"></i> Back-end</h3><ul class="chips"><li><i class="devicon-nodejs-plain" aria-hidden="true"></i>Node.js</li><li><i class="devicon-express-original" aria-hidden="true"></i>Express</li><li><i class="devicon-java-plain" aria-hidden="true"></i>Java</li><li><i class="devicon-python-plain" aria-hidden="true"></i>Python</li><li><i class="bi bi-arrow-left-right" aria-hidden="true"></i>API REST</li><li><i class="bi bi-key" aria-hidden="true"></i>JWT</li><li><i class="bi bi-diagram-3" aria-hidden="true"></i>MVC e POO</li></ul></article>
+<article class="card"><h3><i class="bi bi-database" aria-hidden="true"></i> Dados</h3><ul class="chips"><li><i class="devicon-mysql-original" aria-hidden="true"></i>MySQL</li><li><i class="bi bi-table" aria-hidden="true"></i>SQL</li><li><i class="bi bi-database-gear" aria-hidden="true"></i>Knex</li><li><i class="bi bi-braces" aria-hidden="true"></i>JSON</li></ul></article>
+<article class="card"><h3><i class="bi bi-tools" aria-hidden="true"></i> Ferramentas e infra</h3><ul class="chips"><li><i class="devicon-git-plain" aria-hidden="true"></i>Git</li><li><i class="devicon-github-original" aria-hidden="true"></i>GitHub</li><li><i class="devicon-linux-plain" aria-hidden="true"></i>Linux</li><li><i class="devicon-postman-plain" aria-hidden="true"></i>Postman</li><li><i class="bi bi-file-earmark-code" aria-hidden="true"></i>Swagger</li><li><i class="devicon-figma-plain" aria-hidden="true"></i>Figma</li><li><i class="devicon-azure-plain" aria-hidden="true"></i>Azure</li><li><i class="bi bi-robot" aria-hidden="true"></i>Claude Code</li></ul></article>
+<article class="card"><h3><i class="bi bi-kanban" aria-hidden="true"></i> Método</h3><ul class="chips"><li><i class="bi bi-arrow-repeat" aria-hidden="true"></i>Scrum</li><li><i class="bi bi-kanban" aria-hidden="true"></i>Kanban</li><li><i class="devicon-trello-plain" aria-hidden="true"></i>Trello</li><li><i class="bi bi-bug" aria-hidden="true"></i>QA</li></ul></article>
+</div>
+</section>
 
-            <div class="grid">
+    <section id="experiencia" class="container">
+<h2>Experiência e formação</h2>
+<h3>Experiência</h3>
+<ul class="timeline">
+<li><i class="bi bi-headset" aria-hidden="true"></i><div class="card"><h4>Estagiário de Suporte Técnico, SEDUC/SP</h4><p class="tags">Janeiro de 2026 até hoje</p><ul><li>Resolvo chamados em Linux e Windows para manter as plataformas educacionais funcionando.</li><li>Ajudo professores e gestores com softwares educacionais e administrativos.</li><li>Oriento usuários sobre boas práticas digitais e segurança da informação.</li></ul></div></li>
+<li><i class="bi bi-box-seam" aria-hidden="true"></i><div class="card"><h4>Almoxarifado, TONNETO</h4><p class="tags">Janeiro de 2023 a junho de 2025</p><p>Controlei em planilhas Excel a entrada e a saída de produtos.</p></div></li>
+</ul>
+<h3>Formação</h3>
+<ul class="timeline">
+<li><i class="bi bi-mortarboard" aria-hidden="true"></i><div class="card"><h4>Engenharia da Computação, UNIVESP</h4><p class="tags">Junho de 2025 até hoje, previsão 2030</p></div></li>
+<li><i class="bi bi-code-slash" aria-hidden="true"></i><div class="card"><h4>Técnico em Desenvolvimento de Sistemas, SENAI</h4><p class="tags">Concluído em dezembro de 2026</p></div></li>
+<li><i class="bi bi-briefcase" aria-hidden="true"></i><div class="card"><h4>Técnico em Administração, ETEC</h4><p class="tags">2020 a 2022</p></div></li>
+</ul>
+<h3>Certificações e idiomas</h3>
+<ul class="chips"><li><i class="bi bi-patch-check" aria-hidden="true"></i>Fundamentos de IA, SENAI (2026)</li><li><i class="bi bi-patch-check" aria-hidden="true"></i>Segurança Cibernética, SENAI (2026)</li><li><i class="bi bi-patch-check" aria-hidden="true"></i>Google Cloud Capacita+ (2026)</li><li><i class="bi bi-patch-check" aria-hidden="true"></i>Ética na IA, SENAI (2025)</li><li><i class="bi bi-translate" aria-hidden="true"></i>Português nativo</li><li><i class="bi bi-translate" aria-hidden="true"></i>Inglês B1</li><li><i class="bi bi-translate" aria-hidden="true"></i>Espanhol B1</li></ul>
+</section>
+  </main>
 
-                <div class="card destaque">
-                    <div class="card-img">
-                    <img src="img/projeto1.png" alt="Projeto">
-                    </div>
-                    <h3>Estaciona App</h3>
-                    <p>Aplicação JAVA desenvolvida com o intuito de ajudar dos de estacionamentos a gerenciar o fluxo de entrade e saida de carros.</p>
-                    <div class="links">
-                        <a href="https://github.com/leandrodosreis/estaciona-app" target="_blank">Projeto</a>
-                        <a href="https://github.com/leandrodosreis" target="_blank">GitHub</a>
-                    </div>
-                </div>
-
-                <div class="card">
-                    <div class="card-img">
-                    <img src="img/projeto2.png" alt="Projeto">
-                    </div>
-                    <h3>Mini Projetos JavaScript</h3>
-                    <p>Pagina WEB feita em conjunto com um dos meus professores com alguns projetos em JavaScript para treinar desenvolvimento em time.</p>
-                    <div class="links">
-                    <a href="https://leandrodosreis.github.io/05-mini-projetos-leandrodosreis/" target="_blank">Projeto</a>
-                    <a href="https://github.com/leandrodosreis" target="_blank">GitHub</a>
-                    </div>
-                </div>
-
-            </div>
-        </div>
-    </section>
-
-    <section id="experiencia">
-        <div class="container center">
-            <h2>Experiência & Formação</h2>
-
-            <div class="exp-box">
-                <h3>Bach Engenharia da Computação</h3>
-                <p>UNIVESP — Em andamento — 2030</p>
-            </div>
-
-            <div class="exp-box">
-                <h3>Tec Desenvolvimento de Sistemas</h3>
-                <p>SENAI — Em andamento — 2026</p>
-            </div>
-
-            <div class="exp-box">
-                <h3>Trabalho: Almoxarifado</h3>
-                <p>TONNETO — Jan/2023 — Jun/2025</p>
-                <P>Neste emprego estive responsavel por contabilizar em planilhas EXCEL a entrada e saida de produtos na empresa.</P>
-            </div>
-
-        </div>
-    </section>
-
-    <footer id="contato">
-        <div class="container center">
-            <h2>Contato</h2>
-            <p>
-                <a href="https://github.com/leandrodosreis" target="_blank">GitHub</a> |
-                <a href="https://www.linkedin.com/in/leandrodosreisfilho2005" target="_blank">LinkedIn</a> |
-                <a href="mailto:leandrodosreisfilho@gmail.com" target="_blank">Email</a>
-            </p>
-        </div>
-    </footer>
+  <footer id="contato">
+<div class="container">
+<h2>Contato</h2>
+<div class="grid contatos">
+<a class="card" href="mailto:leandrodosreisfilho@gmail.com"><i class="bi bi-envelope" aria-hidden="true"></i><span><strong>E-mail</strong><br>leandrodosreisfilho@gmail.com</span></a>
+<a class="card" href="https://www.linkedin.com/in/leandrodosreisfilho2005" target="_blank" rel="noopener"><i class="bi bi-linkedin" aria-hidden="true"></i><span><strong>LinkedIn</strong><br>in/leandrodosreisfilho2005</span></a>
+<a class="card" href="https://github.com/leandrodosreis" target="_blank" rel="noopener"><i class="bi bi-github" aria-hidden="true"></i><span><strong>GitHub</strong><br>leandrodosreis</span></a>
+</div>
+</div>
+</footer>
 
 </body>
 </html>
